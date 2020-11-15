@@ -21,7 +21,7 @@ Observe the following screenshots for how to save each type of log. We recommend
 
 ## Step 2: Submitting the issue
 
-Once you have saved the logs, please browse to [https://github.com/DeFiCh/defi-app/issues](https://github.com/DeFiCh/defi-app/issues) and open an issue using the new issue button shown below on the top right:
+Once you have saved the logs, please browse to [https://github.com/DeFiCh/app/issues](https://github.com/DeFiCh/app/issues) and open an issue using the new issue button shown below on the top right:
 
 ![New issue](https://defi-media.s3-ap-southeast-1.amazonaws.com/Screenshot+2020-10-22+at+3.23.57+PM.png)
 
