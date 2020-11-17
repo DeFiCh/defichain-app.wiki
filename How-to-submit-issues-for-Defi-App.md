@@ -1,4 +1,4 @@
-As Defi-App is an open source project, we encourage users to submit their own issues when they encounter a problem using the app. This guide will show you how to submit an issue, it's a painless and easy process!
+As Defi-App is an open source project, we encourage users to submit their own issues when they encounter a problem using the app. This guide will show you how to submit an issue, it's a painless and easy process! You may also refer to Telegram and Reddit to ask questions where the community can help.
 
 ## Step 1: Gather log files
 
