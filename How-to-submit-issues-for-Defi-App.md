@@ -27,6 +27,13 @@ Once you have saved the logs, please browse to [https://github.com/DeFiCh/app/is
 
 Please write a clear description of the problem you are facing. Include screenshots if you can, and make sure to specify the operating system platform, and any other relevant details.
 
+_For example_   
+– Defi-app version: v2.0.0  
+– Browser / device: Chrome 86.0.4240.111  
+– OS: macOS Catalina 10.15.7  
+– Describe bug:   
+_Attach screenshot of bug_    
+    
 Next you are recommended to attach the logs. The logs can be attached by dragging and dropping them onto the issue page like so:
 
 ![Attach logs](https://defi-media.s3-ap-southeast-1.amazonaws.com/Screenshot+2020-10-22+at+3.23.14+PM.png)
