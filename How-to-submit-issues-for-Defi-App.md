@@ -9,6 +9,8 @@ There are 3 types of logs:
 * Binary logs
 * App config
 
+**IMPORTANT NOTE: App Logs may contain sensitive information such as private keys or failed mnemonic phrase entries, please open your log files in a text editor and ensure there is no private information before submitting. DeFiChain is not responsible for any leaked data due to user error**
+
 Observe the following screenshots for how to save each type of log. We recommend submitting all the logs when creating an issue:
 
 ![Save logs](https://defi-media.s3-ap-southeast-1.amazonaws.com/Screenshot+2020-10-22+at+3.19.48+PM.png)
