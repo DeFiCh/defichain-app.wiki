@@ -76,3 +76,5 @@ For an unencrypted wallet, `unlocked_until` is missing. It would not even show `
 1. Once you are sure that your wallet is securely encrypted, make sure you dispose of your encrypted `wallet.dat` that you backed up earlier. 
 
 2. To change passphrase, use `walletpassphrasechange "oldpassphrase" "newpassphrase"`.
+
+3. The steps described in this guide will be integrated in future releases of DeFiChain's app. Also, hardware wallet support via Ledger is also under work.
