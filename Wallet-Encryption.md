@@ -12,9 +12,9 @@ This guide shows how you can perform the wallet encryption and decryption, also 
 2. Unlocking your wallet
 3. Locking your wallet
 4. Checking your wallet encryption status
-5. Changing your wallet encryption passphrase
+5. Tips
 
-## Securing Your Wallet
+## 1. Securing your wallet
 
 1. Back up your existing `wallet.dat` somewhere safe. This file is very important to recover your DFI and DeFi Standard Tokens (DSTs) should things go wrong. The file can usually be located at the following paths:
     - `~/.defi/wallets` for Linux
@@ -25,9 +25,54 @@ This guide shows how you can perform the wallet encryption and decryption, also 
 
 1. To secure your wallet for the first time, generate a nice long random passphrase. For illustration purposes, this guide will be using the following passphrase `REPLACE_THIS_WITH_A_LONG_SECURE_PASSPHRASE`. You can use any random passphrase generator, ideally offline ones. Write it down securely.
 
-1. Lock your wallet by typing the following at the Console: `encryptwallet REPLACE_THIS_WITH_A_LONG_SECURE_PASSPHRASE`.
+1. Lock your wallet by typing the following at the Console: 
+
+    ```
+    encryptwallet REPLACE_THIS_WITH_A_LONG_SECURE_PASSPHRASE
+    ```
 
     It should take a few seconds and you should see a message `wallet encrypted`.  At this point onwards, your wallet, i.e. `wallet.dat` file will be encrypted by default. 
 
     Your DeFi App will function as normal for view-only, and your DeFi liquidity mining rewards will be streamining in as usual. Try to send some DFI or DST, you should now be seeing the following message: `Add-on auth TX failed: Can't sign TX`. This shows that your wallet keys are now encrypted. Hacker having access to your wallet at this stage would only be able to view your holdings, but unable to spend it.
 
+## 2. Unlocking your wallet
+
+As your wallet state is now locked and encrypted by default, you now need to unlock your wallet every time you want to make a transaction, e.g. sending DFI or DST, performing DEX swap, adding liquidity, etc.
+
+To unlock, go to Console, and enter:
+
+```
+walletpassphrase REPLACE_THIS_WITH_A_LONG_SECURE_PASSPHRASE 60
+```
+
+This will unlock your wallet for 60 seconds. Thereafter it would automatically revert itself to locked state again.
+
+Now you can go to your app and make any transaction you desire to make, within 60 seconds. If you find yourself getting the `Add-on auth TX failed: Can't sign TX` as you are trying to make a transaction, it means that your wallet is now locked again, you will have to unlock it again with `walletpassphrase` as above.
+
+## 3. Locking your wallet
+
+If you find that you complete your transaction in a shorter time and you want to ensure that your wallet is locked immediately without waiting for timeout, simply enter
+
+```
+walletlock
+```
+
+This immediately locks your wallet and prevent any further transactions from carried out!
+
+## 4. Checking your wallet encryption status
+
+To ensure that your wallet is really locked and encrypted, you can enter:
+
+```
+getwalletinfo
+```
+
+For an encrypted wallet, you should be seeing a response that includes `"unlocked_until": 1609145224`. When a wallet is locked, `unlocked_until` should show `0`. When it is unlocked, it would show a [UNIX timestamp](https://www.epochconverter.com).
+
+For an unencrypted wallet, `unlocked_until` is missing. It would not even show `0`. 
+
+## 5. Tips
+
+1. Once you are sure that your wallet is securely encrypted, make sure you dispose of your encrypted `wallet.dat` that you backed up earlier. 
+
+2. To change passphrase, use `walletpassphrasechange "oldpassphrase" "newpassphrase"`.
