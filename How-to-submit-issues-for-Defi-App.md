@@ -21,6 +21,8 @@ Observe the following screenshots for how to save each type of log. We recommend
 
 ![Save logs](https://defi-media.s3-ap-southeast-1.amazonaws.com/Screenshot+2020-10-22+at+3.20.25+PM.png)
 
+<a href="https://imgur.com/hQpNx1Y"><img src="https://i.imgur.com/hQpNx1Y.png" title="source: imgur.com" /></a>
+
 ## Step 2: Submitting the issue
 
 Once you have saved the logs, please browse to [https://github.com/DeFiCh/app/issues](https://github.com/DeFiCh/app/issues) and open an issue using the new issue button shown below on the top right:
@@ -31,7 +33,8 @@ Please write a clear description of the problem you are facing. Include screensh
     
 Next you are recommended to attach the logs. The logs can be attached by dragging and dropping them onto the issue page like so:
 
-![Attach logs](https://defi-media.s3-ap-southeast-1.amazonaws.com/Screenshot+2020-10-22+at+3.23.14+PM.png)
+
+<a href="https://imgur.com/llWQwcJ"><img src="https://i.imgur.com/llWQwcJ.png" title="source: imgur.com" /></a>
 
 Once you are finished, please click "Submit new issue". The team will review your issue and get back to you by replying on the issue directly.
 
