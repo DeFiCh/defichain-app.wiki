@@ -73,7 +73,7 @@ For an unencrypted wallet, `unlocked_until` is missing. It would not even show `
 
 ## 5. Tips
 
-1. Once you are sure that your wallet is securely encrypted, make sure you dispose of your unencrypted `wallet.dat` that you backed up earlier. 
+1. Once you are sure that your wallet is securely encrypted, make sure you dispose of your unencrypted `wallet.dat` that you backed up earlier. You do not need it anymore.
 
 2. To change passphrase, use `walletpassphrasechange "oldpassphrase" "newpassphrase"`.
 
