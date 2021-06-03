@@ -1,1 +1,1 @@
-Welcome to the defi-app-2 wiki!
+Welcome to the DeFi Wallet wiki!
